@@ -25,7 +25,7 @@ README.md — описание проекта и инструкции по за�
 
 Запуск app.py
 
-<img width="883" height="156" alt="image" src="https://github.com/user-attachments/assets/0c729425-feb7-471e-a660-63b9ee792321" />
+<img width="852" height="131" alt="image" src="https://github.com/user-attachments/assets/b23f5a8f-397f-431c-a9b1-a39b6e10d4b8" />
 
 Запуск SQL Injection без исправлений
 
