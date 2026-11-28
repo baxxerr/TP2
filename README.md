@@ -24,16 +24,21 @@ README.md — описание проекта и инструкции по за�
 6. Файл security_fix.diff содержит изменения, сделанные для устранения уязвимостей.
 
 Запуск app.py
+
 <img width="883" height="156" alt="image" src="https://github.com/user-attachments/assets/0c729425-feb7-471e-a660-63b9ee792321" />
 
 Запуск SQL Injection без исправлений
+
 <img width="526" height="295" alt="image" src="https://github.com/user-attachments/assets/56e0037d-795c-4779-9a86-fe5d427ab440" />
 
 Запуск SQL Injection с исправлениями
+
 <img width="516" height="270" alt="image" src="https://github.com/user-attachments/assets/07108306-045b-4004-9de9-8014df8a92fc" />
 
 Запуск IDOR без исправлений
+
 <img width="447" height="103" alt="image" src="https://github.com/user-attachments/assets/fbb61109-1397-4af5-91ef-7a6920301ecd" />
 
 Запуск IDOR с исправлениями
+
 <img width="454" height="139" alt="image" src="https://github.com/user-attachments/assets/b5fb323e-ee20-47ac-923f-6fd03fe79aa2" />
